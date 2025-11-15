@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Poésie</title>
+        <link rel="stylesheet" href="web.css">
+        <style>
+            body{
+                background-color: black;
+            }
+            h1{
+                text-align: center;
+                font-size: 34px;
+                color: white;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                border: 2px solid white;
+            }
+            h2{
+                text-align: center;
+                font-size: 20px;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+        </style>
+    </head>
+    <body> 
+        <h1 id="texteh1">
+            Ma chére
+        </h1>
+        <h2 id="texteh2">
+            Il y a dans ton regard un éclat que je n’ai jamais su nommer.
+Un éclat rare, presque fragile, qui dit plus que tes mots n’osent laisser passer.
+Et pourtant, malgré cette lumière que je sens vibrer entre nous,
+le destin semble avoir tracé une ligne que je ne peux franchir.
+
+Je ne t’écris pas pour te convaincre,
+ni pour te retenir.
+Je t’écris parce que le silence aurait trahi tout ce que ton existence a éveillé en moi.
+
+Il y a des choses qu’on ressent sans les posséder,
+des âmes qu’on reconnaît sans pouvoir les rejoindre.
+Tu es de celles-là.
+
+Je sais que tu m’apprécies — je l’ai vu dans la douceur de tes gestes,
+dans les hésitations de ta voix quand tu dis que rien n’est possible.
+Je comprends.
+Les circonstances sont des murs que même nos regards ne peuvent abattre.
+
+Pourtant, laisse-moi te dire ceci :
+rencontrer quelqu’un comme toi,
+c’est comme découvrir une lumière dont on ne savait pas avoir manqué.
+Et même si le monde ne veut pas nous laisser nous approcher davantage,
+je te garderai sans amertume,
+comme on garde un parfum dans la mémoire,
+comme on garde une étoile dans la nuit.
+
+Je ne te demande rien.
+Je ne te reproche rien.
+Je te remercie simplement —
+pour ce que tu es,
+pour ce que j’ai ressenti,
+pour ce que tu as fait vibrer en moi, même sans le vouloir.
+
+Peut-être que dans une autre vie,
+ou dans un autre temps,
+nos chemins auraient pu s’attacher l’un à l’autre.
+Mais ici, maintenant, je respecte ta distance,
+et je chéris ce que la vie m’a laissé entrevoir de toi.
+
+Prends soin de ton cœur.
+Il est beau.
+Et même si je ne peux pas en faire partie,
+je suis heureux d’avoir croisé sa lumière.
+
+Avec une affection que rien n’efface,
+        </h2>
+        <script>
+            const texteh2 = document.getElementById("texteh2");
+            let isRevealed = false;
+
+            texteh2.addEventListener('mouseenter', function(){
+                if (!isRevealed) {
+                    texteh2.classList.add('revealed');
+                    isRevealed = true;
+                    console.log("Animation jouée");
+                }
+            });
+        </script>
+    </body>
+</html>

@@ -1,0 +1,22 @@
+@keyframes fadein{
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+h1{
+    animation : bounce 1s ease-in-out infinite;
+}
+
+ h2{
+    color:black
+ }
+ h2.revealed{
+    color: white;
+    animation: fadein 0.5s ease-in-out;
+}
